@@ -1,0 +1,35 @@
+{
+  "Quant": [
+    {
+      "question": "What is 25 × 16?",
+      "options": ["300", "350", "400", "450"],
+      "answer": "400"
+    },
+    {
+      "question": "What is 15% of 200?",
+      "options": ["25", "30", "35", "40"],
+      "answer": "30"
+    }
+  ],
+  "Reasoning": [
+    {
+      "question": "Find next: 2, 4, 8, 16, ?",
+      "options": ["18", "24", "32", "64"],
+      "answer": "32"
+    }
+  ],
+  "English": [
+    {
+      "question": "Choose correct spelling",
+      "options": ["Recieve", "Receive", "Receeve", "Receve"],
+      "answer": "Receive"
+    }
+  ],
+  "General Awareness": [
+    {
+      "question": "Capital of India?",
+      "options": ["Mumbai", "Delhi", "Chennai", "Kolkata"],
+      "answer": "Delhi"
+    }
+  ]
+}
